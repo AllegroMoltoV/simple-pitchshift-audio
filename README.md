@@ -99,6 +99,10 @@ The source code, workflow, documentation, and logo of this plugin were written w
 
 ## 更新履歴
 
+### 1.1.1
+
+- GitHub Actions の Windows のランナーのイメージから unzip が無くなったため、CI で zip を読む処理を CMake に替えました。README の掲載ページへのリンクを新しいドメインにし、AI 利用の開示を足しました。プラグインの信号処理とファイルの配置は 1.1.0 から変わりません。
+
 ### 1.1.0
 
 - Linux x86_64 向けの VST 3 と CLAP を足しました。CI で pluginval と clap-validator の検証を通しています。Windows 向けの版の信号処理とファイルの配置は 1.0.1 から変わりません。
