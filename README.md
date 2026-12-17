@@ -1,5 +1,7 @@
 # Simple Pitch Shift
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/simple-pitchshift-audio)
+
 DAW 向けのピッチシフトのオーディオプラグインです。話し声や歌声の高さと声質を、リアルタイムに変えられます。Windows x64 と Linux x86_64 向けに、VST® 3 と CLAP の形式で配布します。
 
 [OBS Studio 向けのシンプルピッチシフト](https://github.com/AllegroMoltoV/simple-pitchshift)の信号処理を DAW に移植したものです。
@@ -114,3 +116,11 @@ The source code, workflow, documentation, and logo of this plugin were written w
 ### 1.0.0
 
 - 最初の版です。OBS Studio 向けの版の信号処理を、VST 3 と CLAP に移植しました。
+
+---
+
+<img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-light.svg#gh-light-mode-only" alt="a11v lab" width="120"><img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-dark.svg#gh-dark-mode-only" alt="a11v lab" width="120">
+
+by [a11v lab](https://a11v.dev/simple-pitchshift-audio).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.
