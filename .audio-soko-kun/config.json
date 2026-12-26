@@ -1,4 +1,7 @@
 {
   "name": "Simple Pitch Shift",
-  "category": "effect"
+  "category": "effect",
+  "paidFeatures": false,
+  "paidServices": [],
+  "restrictedAssets": false
 }
